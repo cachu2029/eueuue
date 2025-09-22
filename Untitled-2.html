@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meowlog — Where every page feels like a cozy nap in the sun.</title>
+  <meta name="description" content="A playful 5-page cat-themed magazine about memes, care tips, and fun facts.">
+  <style>
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Comic Sans MS', 'Segoe UI', sans-serif;
+      background:linear-gradient(180deg,#ffe9f0,#fff8e1);
+      color:#222;
+    }
+    .site-wrapper{display:flex;flex-direction:column;align-items:center;padding:24px;min-height:100vh}
+    .container{width:100%;max-width:1100px;background:#fff;border-radius:24px;box-shadow:0 8px 20px rgba(0,0,0,0.1);overflow:hidden}
+    header{display:flex;justify-content:space-between;align-items:center;background:#ffb6c1;padding:20px 30px}
+    .brand{font-size:28px;font-weight:700;color:#4b2e2e}
+    nav ul{list-style:none;display:flex;gap:16px;margin:0;padding:0}
+    nav a{text-decoration:none;color:#4b2e2e;padding:6px 10px;border-radius:8px;font-weight:600}
+    nav a:hover,nav a[aria-current="page"]{background:#ffdce2}
+    main{padding:36px 50px}
+    .page{display:none}
+    .page.active{display:block}
+    h2{font-size:32px;margin-top:0;color:#4b2e2e}
+    p.lead{font-size:18px;color:#5c3b3b;margin-bottom:20px}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:24px}
+    .card{background:#fff7f8;border:2px solid #ffccd5;border-radius:16px;padding:16px;box-shadow:0 4px 12px rgba(0,0,0,0.05);transition: transform 0.2s, box-shadow 0.2s;}
+    .card img{width:100%;border-radius:12px}
+    .card h3{margin:12px 0 6px;font-size:20px;color:#5c3b3b}
+    .page ul{margin-top:16px;line-height:1.8}
+    footer{background:#ffb6c1;text-align:center;padding:14px;color:#4b2e2e;font-weight:600;margin-top:20px}
+
+    .card a {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+    }
+    .card a:hover {
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+  <div class="site-wrapper">
+    <div class="container">
+      <header>
+        <div class="brand">🐾 Meowlog</div>
+        <nav>
+          <ul>
+            <li><a href="#home" data-route="home" aria-current="page">Home</a></li>
+            <li><a href="#breeds" data-route="breeds">Breeds</a></li>
+            <li><a href="#care" data-route="care">Care Tips</a></li>
+            <li><a href="#memes" data-route="memes">Memes</a></li>
+            <li><a href="#about" data-route="about">About</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+
+        <section id="home" class="page active">
+          <h2>Welcome to my Meowgazine 🐱</h2>
+          <p class="lead">A purr-fect place for all cat lovers! Discover adorable breeds, get easy care tips, enjoy funny cat memes, and dive into the pawsome world of felines.</p>
+          <div class="card-grid">
+            <div class="card">
+              <a href="#breeds">
+                <img src="https://www.shutterstock.com/image-photo/portraits-adult-cats-different-breeds-600nw-1967233444.jpg" alt="A group of adult cats of different breeds">
+                <h3>Meet the Breeds</h3>
+                <p>Explore some of the world’s most well-known and beloved cat breeds, admired for their unique looks and personalities.</p>
+              </a>
+            </div>
+            <div class="card">
+              <a href="#care">
+                <img src="https://images.kittyclysm.com/wp-content/uploads/2019/03/13161325/best-brush-for-cats-with-long-hair-furminator.jpg" alt="A cat being groomed with a brush">
+                <h3>Cat Care 101</h3>
+                <p>Easy grooming, feeding, and playtime tips to keep your furball happy.</p>
+              </a>
+            </div>
+            <div class="card">
+              <a href="#memes">
+                <img src="https://i.redd.it/kg82lbnu0ste1.png" alt="Funny cat meme">
+                <h3>Cat Memes</h3>
+                <p>The internet belongs to cats — get ready to laugh!</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section id="breeds" class="page">
+          <h2>Cat Breeds Spotlight</h2>
+          <div class="card-grid">
+            <div class="card">
+              <img src="https://images.wagwalkingweb.com/media/daily_wag/blog_articles/hero/1678934108.5188236/everything-you-need-to-know-about-siamese-cats.png" alt="Siamese cat">
+              <h3>Siamese</h3>
+              <p>Sleek, vocal, and affectionate with striking blue eyes.</p>
+            </div>
+            
+            <div class="card">
+              <img src="https://www.dutch.com/cdn/shop/articles/shutterstock_538333303.jpg?v=1683242960" alt="Persian cat">
+              <h3>Persian</h3>
+              <p>Fluffy, calm, and gentle, known for their sweet personality.</p>
+            </div>
+            
+            <div class="card">
+              <img src="https://tica.org/wp-content/uploads/2018/08/Sphynx1-e1730736648691.jpg" alt="Sphynx cat">
+              <h3>Sphynx</h3>
+              <p>Hairless, friendly, and loves attention — the ultimate lap cat.</p>
+            </div>
+            
+            <div class="card">
+              <img src="https://www.zooplus.ie/magazine/wp-content/uploads/2019/04/maine-coon-cat-breed.webp" alt="Maine Coon cat">
+              <h3>Maine Coon</h3>
+              <p>Large, friendly, and loyal — the “gentle giants” of cats.</p>
+            </div>
+
+            <div class="card">
+              <img src="https://static.wixstatic.com/media/a0115a_4a836d0ffa8744ff9130ae29d2a2c3ef~mv2.jpg/v1/fill/w_870,h_434,al_c,q_85,enc_avif,quality_auto/a0115a_4a836d0ffa8744ff9130ae29d2a2c3ef~mv2.jpg" alt="British Shorthair cat">
+              <h3>British Shorthair</h3>
+              <p>Round-faced, calm, and easygoing — known for their plush coats.</p>
+            </div>
+
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQCHXta4YSysA5QtEed-haNPrzp5HXV4-dow&s" alt="Ragdoll cat">
+              <h3>Ragdoll</h3>
+              <p>Gentle, affectionate, and often go floppy when held — true cuddle cats.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="care" class="page">
+          <h2>Cat Care Tips</h2>
+          <p>Keeping your cat healthy and happy is easier than you think! Here are a few simple tips every cat parent should know:</p>
+          <ul>
+            <li>🪮 Brush your cat regularly to reduce shedding and prevent hairballs.</li>
+            <li>🍗 Provide a balanced, high-quality diet for good health.</li>
+            <li>🎾 Schedule daily playtime to keep your cat active and happy.</li>
+            <li>🏥 Take your cat for regular check-ups to catch health issues early.</li>
+          </ul>
+        </section>
+
+        <section id="memes" class="page">
+          <h2>Top Cat Memes 😹</h2>
+          <p>Because no cat magazine is complete without internet-famous felines!</p>
+          <div class="card-grid">
+            <div class="card">
+              <img src="https://alwayspets.com/wp-content/uploads/2024/11/b1b143abbaeb413e907e188f7957c7d6.webp" alt="Funny cat meme 1">
+            </div>
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlDuf8wt1I9eivJtRf2WGl0LzNrcNOttrLEw&s" alt="Funny cat meme 2">
+            </div>
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIY4JUP8oxMxK-jSspp2bRgfWB0AFY8F9zGg&s" alt="Funny cat meme 3">
+            </div>
+            <div class="card">
+              <img src="https://i.pinimg.com/1200x/66/08/53/6608533e834ad3dd69300aa5508bfdb2.jpg" alt="Funny cat meme 4">
+            </div>
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDSPmkH5P4O9oA8FAPmneOeEhoz10f5ZlkjQ&s" alt="Funny cat meme 5">
+            </div>
+            <div class="card">
+              <img src="https://w0.peakpx.com/wallpaper/4/404/HD-wallpaper-cute-cat-meme-animals-cats-kitten-memes.jpg" alt="Funny cat meme 6">
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="page">
+          <h2>About the Author 🎀</h2>
+          <p>Hi! I’m Chesna Soffia A. Chu from 9-Samat, and I love cats. I made this magazine to share just how cute, funny, and special they are — from their silly little habits to their gentle and comforting side. My goal is to inspire you to appreciate cats more and maybe even take care of one yourself someday. I hope you had fun reading, discovered something new, and enjoyed seeing just how adorable these cats can be! Thanks for reading, and may your day be as soft and cozy as a cat’s paw! 🐾</p>
+        </section>
+
+      </main>
+      <footer>🐾 Made with love for cats • Meowlog </footer>
+    </div>
+  </div>
+
+  <script>
+    const links = document.querySelectorAll('nav a[data-route]');
+    const pages = document.querySelectorAll('.page');
+    function showPage(id){
+      pages.forEach(p=>p.classList.toggle('active', p.id===id));
+      links.forEach(l=>l.removeAttribute('aria-current'));
+      const active = document.querySelector('nav a[data-route="'+id+'"]');
+      if(active) active.setAttribute('aria-current','page');
+      history.replaceState(null,'','#'+id);
+    }
+    links.forEach(l=>l.addEventListener('click',e=>{e.preventDefault();showPage(l.dataset.route)}));
+    const start = location.hash.replace('#','') || 'home';
+    if(document.getElementById(start)) showPage(start);
+  </script>
+</body>
+</html>
